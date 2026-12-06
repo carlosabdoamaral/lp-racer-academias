@@ -23,15 +23,38 @@ export interface Horario {
   abre: string
   fecha: string
 }
+export interface Plano {
+  nome: string
+  tipo?: string
+  preco: string
+  periodo?: string
+  destaque?: boolean
+}
+export interface Unidade {
+  nome: string
+  endereco: string
+  bairro?: string
+  cidade: string
+  uf?: string
+  cep?: string
+  whatsapp: string
+  telefone?: string
+  mapsUrl?: string
+  destaque?: string
+  horarios?: Horario[]
+  planos: Plano[]
+}
 
 export interface SiteContent {
+  unidades?: Unidade[]
   empresa: { nome: string; slogan: string; descricao: string; fundacao?: number | null }
   nicho: { id: string; subnicho?: string }
   schemaType: string
   hero: { titulo: string; subtitulo: string; cta: string; imagem?: string; imagemAlt?: string }
   proposta: { titulo: string; itens: PropostaItem[] }
   servicos: Servico[]
-  sobre: { titulo: string; texto: string }
+  sobre: { titulo: string; texto: string; imagem?: string; imagemAlt?: string }
+  galeria?: { src: string; alt: string }[]
   diferenciais: { texto: string }[]
   depoimentos: Depoimento[]
   faq: FaqItem[]

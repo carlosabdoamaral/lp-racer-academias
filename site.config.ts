@@ -6,4 +6,6 @@ export default {
   ga4Id: '',
   formspreeId: '',
   locale: 'pt-BR',
+  // true = versão de demonstração: meta noindex e robots.txt sem sitemap. Trocar para false quando o cliente aprovar.
+  noindex: true,
 }

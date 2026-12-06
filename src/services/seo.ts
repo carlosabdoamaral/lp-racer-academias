@@ -59,6 +59,7 @@ export function buildHead(s: SiteContent, path = '/', title = s.seo.titulo): Use
     { name: 'twitter:title', content: title },
     { name: 'twitter:description', content: s.seo.descricao },
   ]
+  if (config.noindex) meta.push({ name: 'robots', content: 'noindex, nofollow' })
   if (s.seo.imagemOg) {
     meta.push({ property: 'og:image', content: s.seo.imagemOg })
     meta.push({ name: 'twitter:image', content: s.seo.imagemOg })

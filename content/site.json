@@ -3,17 +3,20 @@
   "empresa": {
     "nome": "Racer Academia",
     "slogan": "Você de bem com a vida",
-    "descricao": "Academia na Trindade, em Florianópolis (SC), com musculação, treinamento funcional, hidroginástica e aulas coletivas. A unidade funciona dentro do Clube dos Oficiais (ABVO).",
-    "fundacao": 1986
+    "descricao": "Rede de academias em Florianópolis e São José (SC), desde 1984, com unidades na Trindade, no Rio Tavares e em Campinas. Musculação, treinamento funcional, natação, hidroginástica, aulas coletivas e artes marciais.",
+    "fundacao": 1984
   },
-  "nicho": { "id": "academia_fitness", "subnicho": "academia de musculação, funcional e hidroginástica com aulas coletivas" },
+  "nicho": {
+    "id": "academia_fitness",
+    "subnicho": "academia de musculação, funcional e hidroginástica com aulas coletivas"
+  },
   "schemaType": "ExerciseGym",
   "hero": {
-    "titulo": "Você de bem com a vida, treinando na Trindade",
-    "subtitulo": "Musculação, funcional, piscina e aulas coletivas em uma só academia, desde 1986. Chame no WhatsApp e conheça a Racer.",
-    "cta": "Fale no WhatsApp e conheça a academia",
-    "imagem": "",
-    "imagemAlt": ""
+    "titulo": "Você de bem com a vida, em 3 unidades",
+    "subtitulo": "Musculação, funcional, piscina, aulas coletivas e lutas desde 1984. Escolha sua unidade, veja os planos e feche pelo WhatsApp.",
+    "cta": "Ver planos e preços",
+    "imagem": "img/hero-1280.webp",
+    "imagemAlt": "Sala de musculação ampla com bancos, aparelhos e alunos treinando ao fundo"
   },
   "proposta": {
     "titulo": "Tudo para você treinar do seu jeito",
@@ -34,8 +37,8 @@
         "icone": "tag"
       },
       {
-        "titulo": "No coração da Trindade",
-        "texto": "Dentro do Clube dos Oficiais (ABVO), na R. Lauro Linhares, com estacionamento e bicicletário.",
+        "titulo": "Três unidades na Grande Florianópolis",
+        "texto": "Trindade e Rio Tavares, em Florianópolis, e Campinas, em São José. Escolha a mais perto de você.",
         "icone": "pin"
       }
     ]
@@ -70,30 +73,56 @@
       "nome": "Personal trainer",
       "descricao": "Atendimento de personal trainer disponível na unidade.",
       "preco": null
+    },
+    {
+      "nome": "Natação",
+      "descricao": "Natação infantil e adulto com a metodologia Gustavo Borges, na unidade Trindade.",
+      "preco": null
+    },
+    {
+      "nome": "Lutas",
+      "descricao": "Boxe e jiu-jitsu no Rio Tavares, e artes marciais em Campinas.",
+      "preco": null
     }
   ],
   "sobre": {
     "titulo": "Sobre a Racer Academia",
-    "texto": "A Racer Academia está na Trindade, em Florianópolis, desde 1986. A unidade funciona dentro do Clube dos Oficiais (ABVO), na R. Lauro Linhares, e reúne musculação, treinamento funcional, hidroginástica e aulas coletivas. Nosso lema é simples: você de bem com a vida."
+    "texto": "A Racer nasceu em 1984 com uma filosofia bem definida: você de bem com a vida. Nos anos 80 e 90 fomos pioneiros trazendo para o Brasil modalidades que revolucionaram o fitness. Hoje são três unidades, na Trindade, no Rio Tavares e em Campinas, com musculação, treinamento funcional, natação, hidroginástica e aulas coletivas.",
+    "imagem": "img/sobre-800.webp",
+    "imagemAlt": "Corredor da sala de musculação com aparelhos e luz do fim de tarde entrando pelas janelas"
   },
   "diferenciais": [
-    { "texto": "Tradição na Trindade desde 1986" },
-    { "texto": "Piscina com aulas de hidroginástica" },
-    { "texto": "Vestiários masculino, feminino e infantil, com armários, chuveiros, toalhas e secador de cabelo" },
-    { "texto": "Estacionamento com vaga acessível, bicicletário e cafeteria" },
-    { "texto": "Banheiro e chuveiro acessíveis e espaço para cadeira de rodas" },
-    { "texto": "Ar-condicionado e Wi-Fi" },
-    { "texto": "Aceita Wellhub e TotalPass" }
+    {
+      "texto": "Tradição desde 1984, com três unidades"
+    },
+    {
+      "texto": "Piscina aquecida com hidroginástica e natação (Trindade)"
+    },
+    {
+      "texto": "Vestiários masculino, feminino e infantil, com armários, chuveiros, toalhas e secador de cabelo"
+    },
+    {
+      "texto": "Estacionamento com vaga acessível, bicicletário e cafeteria"
+    },
+    {
+      "texto": "Banheiro e chuveiro acessíveis e espaço para cadeira de rodas"
+    },
+    {
+      "texto": "Ar-condicionado e Wi-Fi"
+    },
+    {
+      "texto": "Aceita Wellhub e TotalPass"
+    }
   ],
   "depoimentos": [],
   "faq": [
     {
-      "pergunta": "Qual o horário de funcionamento da Racer Academia na Trindade?",
-      "resposta": "De segunda a sexta, das 6h30 às 22h, e aos sábados, das 8h30 às 13h30. Aos domingos a academia fica fechada."
+      "pergunta": "Qual o horário da unidade Trindade?",
+      "resposta": "De segunda a sexta, das 6h30 às 22h, e aos sábados, das 8h30 às 13h30. Aos domingos a academia fica fechada. Para Rio Tavares e Campinas, consulte pelo WhatsApp da unidade."
     },
     {
-      "pergunta": "Onde fica a Racer Academia?",
-      "resposta": "Na R. Lauro Linhares, 1250, Trindade, Florianópolis (SC), CEP 88036-002, dentro do Clube dos Oficiais (ABVO)."
+      "pergunta": "Onde ficam as unidades da Racer?",
+      "resposta": "Trindade: R. Lauro Linhares, 1250, Florianópolis. Rio Tavares: Rod. Dr. Antônio Luiz Moura Gonzaga, 3126, Florianópolis. Campinas: Av. Cruz e Souza, 574, São José."
     },
     {
       "pergunta": "A Racer aceita Wellhub e TotalPass?",
@@ -101,7 +130,7 @@
     },
     {
       "pergunta": "A academia tem piscina e hidroginástica?",
-      "resposta": "Sim. A unidade tem piscina e oferece aulas de hidroginástica."
+      "resposta": "Sim, na unidade Trindade. A piscina é aquecida, com hidroginástica e natação infantil e adulto."
     },
     {
       "pergunta": "Quais aulas coletivas a Racer oferece?",
@@ -117,7 +146,7 @@
     },
     {
       "pergunta": "Quanto custam os planos da Racer?",
-      "resposta": "Para saber valores e planos, consulte pelo WhatsApp. Nossa equipe responde e pode combinar a sua visita."
+      "resposta": "Depende da unidade. Na Trindade, a partir de R$ 265 por mês no recorrente. No Rio Tavares, a partir de R$ 239 por mês. Em Campinas, a partir de R$ 120 por mês no semestral. Veja todos na seção de planos e feche pelo WhatsApp."
     }
   ],
   "localizacao": {
@@ -129,19 +158,150 @@
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=R.+Lauro+Linhares,+1250,+Trindade,+Florian%C3%B3polis,+SC,+88036-002"
   },
   "horarios": [
-    { "dias": "Segunda a sexta", "abre": "06:30", "fecha": "22:00" },
-    { "dias": "Sábado", "abre": "08:30", "fecha": "13:30" }
+    {
+      "dias": "Segunda a sexta",
+      "abre": "06:30",
+      "fecha": "22:00"
+    },
+    {
+      "dias": "Sábado",
+      "abre": "08:30",
+      "fecha": "13:30"
+    }
   ],
   "contato": {
     "whatsapp": "5548988450699",
-    "mensagemWhatsapp": "Olá! Vim pelo site da Racer Academia e gostaria de informações sobre os planos e uma visita à unidade da Trindade.",
+    "mensagemWhatsapp": "Olá! Vim pelo site da Racer Academia e gostaria de informações sobre os planos.",
     "telefone": "(48) 98845-0699",
     "email": "",
     "instagram": "https://www.instagram.com/raceracademia/"
   },
   "seo": {
-    "titulo": "Racer Academia Trindade | Academia em Florianópolis",
-    "descricao": "Academia na Trindade, em Florianópolis, desde 1986: musculação, funcional, hidroginástica e aulas coletivas. Aceita Wellhub e TotalPass.",
-    "imagemOg": ""
-  }
+    "titulo": "Racer Academia | Academias em Florianópolis e São José",
+    "descricao": "Racer Academia desde 1984: Trindade, Rio Tavares e Campinas. Musculação, funcional, piscina e aulas coletivas. Veja planos e feche pelo WhatsApp.",
+    "imagemOg": "https://carlosabdoamaral.github.io/lp-racer-academias/img/hero-1280.webp"
+  },
+  "unidades": [
+    {
+      "nome": "Trindade",
+      "endereco": "R. Lauro Linhares, 1250",
+      "bairro": "Trindade",
+      "cidade": "Florianópolis",
+      "uf": "SC",
+      "cep": "88036-002",
+      "whatsapp": "5548988450699",
+      "telefone": "(48) 3233-2946",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=R.%20Lauro%20Linhares%2C%201250%2C%20Trindade%2C%20Florian%C3%B3polis%2C%20SC",
+      "destaque": "Piscina aquecida, natação e hidroginástica",
+      "horarios": [
+        {
+          "dias": "Segunda a sexta",
+          "abre": "06:30",
+          "fecha": "22:00"
+        },
+        {
+          "dias": "Sábado",
+          "abre": "08:30",
+          "fecha": "13:30"
+        }
+      ],
+      "planos": [
+        {
+          "nome": "Academia recorrente",
+          "tipo": "Recorrente",
+          "preco": "R$ 265",
+          "periodo": "por mês",
+          "destaque": true
+        },
+        {
+          "nome": "Academia mensal",
+          "tipo": "À vista",
+          "preco": "R$ 285",
+          "periodo": "à vista"
+        }
+      ]
+    },
+    {
+      "nome": "Rio Tavares",
+      "endereco": "Rod. Dr. Antônio Luiz Moura Gonzaga, 3126",
+      "bairro": "Rio Tavares",
+      "cidade": "Florianópolis",
+      "uf": "SC",
+      "cep": "88048-300",
+      "whatsapp": "5548991801994",
+      "telefone": "(48) 3238-7786",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rodovia%20Doutor%20Ant%C3%B4nio%20Luiz%20Moura%20Gonzaga%2C%203126%2C%20Rio%20Tavares%2C%20Florian%C3%B3polis%2C%20SC",
+      "destaque": "Desde 2014, com yoga, boxe e jiu-jitsu",
+      "horarios": [],
+      "planos": [
+        {
+          "nome": "Assinatura recorrente mensal",
+          "tipo": "Recorrente",
+          "preco": "R$ 239",
+          "periodo": "por mês",
+          "destaque": true
+        },
+        {
+          "nome": "Mensal comum",
+          "tipo": "À vista",
+          "preco": "R$ 269",
+          "periodo": "à vista"
+        },
+        {
+          "nome": "Avaliação física",
+          "tipo": "À vista",
+          "preco": "R$ 100",
+          "periodo": "à vista"
+        }
+      ]
+    },
+    {
+      "nome": "Campinas",
+      "endereco": "Av. Cruz e Souza, 574",
+      "bairro": "Campinas",
+      "cidade": "São José",
+      "uf": "SC",
+      "cep": "88101-090",
+      "whatsapp": "554896271400",
+      "telefone": "(48) 3375-8775",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Avenida%20Cruz%20e%20Souza%2C%20574%2C%20Campinas%2C%20S%C3%A3o%20Jos%C3%A9%2C%20SC",
+      "destaque": "Musculação, Boot Camp e artes marciais",
+      "horarios": [],
+      "planos": [
+        {
+          "nome": "Assinatura Racer",
+          "tipo": "Recorrente",
+          "preco": "R$ 125",
+          "periodo": "por mês",
+          "destaque": true
+        },
+        {
+          "nome": "Musculação recorrente semestral",
+          "tipo": "Recorrente",
+          "preco": "R$ 120",
+          "periodo": "por mês, R$ 720 em 6x"
+        },
+        {
+          "nome": "Musculação mensal",
+          "tipo": "À vista",
+          "preco": "R$ 145",
+          "periodo": "à vista"
+        }
+      ]
+    }
+  ],
+  "galeria": [
+    {
+      "src": "img/estrutura-1-800.webp",
+      "alt": "Halteres em primeiro plano e alunos treinando nos aparelhos"
+    },
+    {
+      "src": "img/estrutura-2-600.webp",
+      "alt": "Sala de musculação com leg press e alunos caminhando entre os aparelhos"
+    },
+    {
+      "src": "img/estrutura-3-600.webp",
+      "alt": "Área de aparelhos com bancos ajustáveis e janelas amplas ao pôr do sol"
+    }
+  ]
 }

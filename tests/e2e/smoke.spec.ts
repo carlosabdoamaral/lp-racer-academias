@@ -5,10 +5,15 @@ test('página inicial renderiza hero, CTA e seções', async ({ page }) => {
   await page.goto('./')
   await expect(page.locator('h1')).toHaveText(site.hero.titulo)
   await expect(page.locator('h1')).toHaveCount(1)
+  // Com planos cadastrados, o CTA do hero leva à seção de planos; sem planos, direto ao WhatsApp.
+  const temPlanos = (site.unidades ?? []).some((u) => u.planos.length > 0)
   await expect(page.getByRole('link', { name: site.hero.cta }).first()).toHaveAttribute(
     'href',
-    /wa\.me/,
+    temPlanos ? '#planos' : /wa\.me/,
   )
+  if (temPlanos) {
+    await expect(page.locator('#planos a[href*="wa.me"]').first()).toBeVisible()
+  }
   await expect(page.locator('#faq details')).toHaveCount(site.faq.length)
   await expect(page.locator('#depoimentos')).toHaveCount(site.depoimentos.length ? 1 : 0)
 })

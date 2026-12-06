@@ -19,48 +19,91 @@
     "seo"
   ],
   "properties": {
-    "$schema": { "type": "string" },
+    "$schema": {
+      "type": "string"
+    },
     "empresa": {
       "type": "object",
       "required": ["nome", "slogan", "descricao"],
       "properties": {
-        "nome": { "type": "string", "minLength": 1 },
-        "slogan": { "type": "string" },
-        "descricao": { "type": "string", "minLength": 1 },
-        "fundacao": { "type": ["integer", "null"] }
+        "nome": {
+          "type": "string",
+          "minLength": 1
+        },
+        "slogan": {
+          "type": "string"
+        },
+        "descricao": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fundacao": {
+          "type": ["integer", "null"]
+        }
       }
     },
     "nicho": {
       "type": "object",
       "required": ["id"],
-      "properties": { "id": { "type": "string", "minLength": 1 }, "subnicho": { "type": "string" } }
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subnicho": {
+          "type": "string"
+        }
+      }
     },
-    "schemaType": { "type": "string", "minLength": 1 },
+    "schemaType": {
+      "type": "string",
+      "minLength": 1
+    },
     "hero": {
       "type": "object",
       "required": ["titulo", "subtitulo", "cta"],
       "properties": {
-        "titulo": { "type": "string", "minLength": 1 },
-        "subtitulo": { "type": "string" },
-        "cta": { "type": "string", "minLength": 1 },
-        "imagem": { "type": "string" },
-        "imagemAlt": { "type": "string" }
+        "titulo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtitulo": {
+          "type": "string"
+        },
+        "cta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "imagem": {
+          "type": "string"
+        },
+        "imagemAlt": {
+          "type": "string"
+        }
       }
     },
     "proposta": {
       "type": "object",
       "required": ["titulo", "itens"],
       "properties": {
-        "titulo": { "type": "string" },
+        "titulo": {
+          "type": "string"
+        },
         "itens": {
           "type": "array",
           "items": {
             "type": "object",
             "required": ["titulo", "texto"],
             "properties": {
-              "titulo": { "type": "string" },
-              "texto": { "type": "string" },
-              "icone": { "type": "string" }
+              "titulo": {
+                "type": "string"
+              },
+              "texto": {
+                "type": "string"
+              },
+              "icone": {
+                "type": "string"
+              }
             }
           }
         }
@@ -72,23 +115,46 @@
         "type": "object",
         "required": ["nome", "descricao"],
         "properties": {
-          "nome": { "type": "string" },
-          "descricao": { "type": "string" },
-          "preco": { "type": ["string", "null"] }
+          "nome": {
+            "type": "string"
+          },
+          "descricao": {
+            "type": "string"
+          },
+          "preco": {
+            "type": ["string", "null"]
+          }
         }
       }
     },
     "sobre": {
       "type": "object",
       "required": ["titulo", "texto"],
-      "properties": { "titulo": { "type": "string" }, "texto": { "type": "string" } }
+      "properties": {
+        "titulo": {
+          "type": "string"
+        },
+        "texto": {
+          "type": "string"
+        },
+        "imagem": {
+          "type": "string"
+        },
+        "imagemAlt": {
+          "type": "string"
+        }
+      }
     },
     "diferenciais": {
       "type": "array",
       "items": {
         "type": "object",
         "required": ["texto"],
-        "properties": { "texto": { "type": "string" } }
+        "properties": {
+          "texto": {
+            "type": "string"
+          }
+        }
       }
     },
     "depoimentos": {
@@ -97,10 +163,19 @@
         "type": "object",
         "required": ["autor", "texto", "fonte"],
         "properties": {
-          "autor": { "type": "string" },
-          "texto": { "type": "string" },
-          "nota": { "type": ["number", "null"] },
-          "fonte": { "type": "string", "minLength": 1 }
+          "autor": {
+            "type": "string"
+          },
+          "texto": {
+            "type": "string"
+          },
+          "nota": {
+            "type": ["number", "null"]
+          },
+          "fonte": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     },
@@ -109,19 +184,38 @@
       "items": {
         "type": "object",
         "required": ["pergunta", "resposta"],
-        "properties": { "pergunta": { "type": "string" }, "resposta": { "type": "string" } }
+        "properties": {
+          "pergunta": {
+            "type": "string"
+          },
+          "resposta": {
+            "type": "string"
+          }
+        }
       }
     },
     "localizacao": {
       "type": "object",
       "required": ["endereco", "cidade"],
       "properties": {
-        "endereco": { "type": "string" },
-        "bairro": { "type": "string" },
-        "cidade": { "type": "string" },
-        "uf": { "type": "string" },
-        "cep": { "type": "string" },
-        "mapsUrl": { "type": "string" }
+        "endereco": {
+          "type": "string"
+        },
+        "bairro": {
+          "type": "string"
+        },
+        "cidade": {
+          "type": "string"
+        },
+        "uf": {
+          "type": "string"
+        },
+        "cep": {
+          "type": "string"
+        },
+        "mapsUrl": {
+          "type": "string"
+        }
       }
     },
     "horarios": {
@@ -130,9 +224,15 @@
         "type": "object",
         "required": ["dias", "abre", "fecha"],
         "properties": {
-          "dias": { "type": "string" },
-          "abre": { "type": "string" },
-          "fecha": { "type": "string" }
+          "dias": {
+            "type": "string"
+          },
+          "abre": {
+            "type": "string"
+          },
+          "fecha": {
+            "type": "string"
+          }
         }
       }
     },
@@ -140,20 +240,138 @@
       "type": "object",
       "required": ["whatsapp"],
       "properties": {
-        "whatsapp": { "type": "string", "pattern": "^[0-9]*$" },
-        "mensagemWhatsapp": { "type": "string" },
-        "telefone": { "type": "string" },
-        "email": { "type": "string" },
-        "instagram": { "type": "string" }
+        "whatsapp": {
+          "type": "string",
+          "pattern": "^[0-9]*$"
+        },
+        "mensagemWhatsapp": {
+          "type": "string"
+        },
+        "telefone": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "instagram": {
+          "type": "string"
+        }
       }
     },
     "seo": {
       "type": "object",
       "required": ["titulo", "descricao"],
       "properties": {
-        "titulo": { "type": "string", "minLength": 1, "maxLength": 60 },
-        "descricao": { "type": "string", "minLength": 1, "maxLength": 155 },
-        "imagemOg": { "type": "string" }
+        "titulo": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "descricao": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 155
+        },
+        "imagemOg": {
+          "type": "string"
+        }
+      }
+    },
+    "unidades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["nome", "endereco", "cidade", "whatsapp", "planos"],
+        "properties": {
+          "nome": {
+            "type": "string"
+          },
+          "endereco": {
+            "type": "string"
+          },
+          "bairro": {
+            "type": "string"
+          },
+          "cidade": {
+            "type": "string"
+          },
+          "uf": {
+            "type": "string"
+          },
+          "cep": {
+            "type": "string"
+          },
+          "whatsapp": {
+            "type": "string",
+            "pattern": "^[0-9]*$"
+          },
+          "telefone": {
+            "type": "string"
+          },
+          "mapsUrl": {
+            "type": "string"
+          },
+          "destaque": {
+            "type": "string"
+          },
+          "horarios": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["dias", "abre", "fecha"],
+              "properties": {
+                "dias": {
+                  "type": "string"
+                },
+                "abre": {
+                  "type": "string"
+                },
+                "fecha": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "planos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["nome", "preco"],
+              "properties": {
+                "nome": {
+                  "type": "string"
+                },
+                "tipo": {
+                  "type": "string"
+                },
+                "preco": {
+                  "type": "string"
+                },
+                "periodo": {
+                  "type": "string"
+                },
+                "destaque": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "galeria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["src", "alt"],
+        "properties": {
+          "src": {
+            "type": "string"
+          },
+          "alt": {
+            "type": "string"
+          }
+        }
       }
     }
   }

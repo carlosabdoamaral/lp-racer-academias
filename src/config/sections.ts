@@ -9,6 +9,7 @@ import TestimonialsSection from '../components/sections/TestimonialsSection.vue'
 import FaqSection from '../components/sections/FaqSection.vue'
 import LocationSection from '../components/sections/LocationSection.vue'
 import ContactSection from '../components/sections/ContactSection.vue'
+import PlansSection from '../components/sections/PlansSection.vue'
 
 export interface SectionEntry {
   id: string
@@ -33,6 +34,18 @@ export const sections: SectionEntry[] = [
     enabled: true,
     hasData: (s) => s.servicos.length > 0,
   },
+  {
+    id: 'planos',
+    component: PlansSection,
+    enabled: true,
+    hasData: (s) => !!s.unidades?.some((u) => u.planos.length > 0),
+  },
+  {
+    id: 'localizacao',
+    component: LocationSection,
+    enabled: true,
+    hasData: (s) => !!s.localizacao.endereco,
+  },
   { id: 'sobre', component: AboutSection, enabled: true, hasData: (s) => !!s.sobre.texto },
   {
     id: 'diferenciais',
@@ -47,12 +60,6 @@ export const sections: SectionEntry[] = [
     hasData: (s) => s.depoimentos.length > 0,
   },
   { id: 'faq', component: FaqSection, enabled: true, hasData: (s) => s.faq.length > 0 },
-  {
-    id: 'localizacao',
-    component: LocationSection,
-    enabled: true,
-    hasData: (s) => !!s.localizacao.endereco,
-  },
   { id: 'contato', component: ContactSection, enabled: true, hasData: () => true },
 ]
 

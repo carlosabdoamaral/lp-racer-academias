@@ -33,5 +33,7 @@ console.log('llms.txt gerado')
 
 // robots.txt com o sitemap da URL pública.
 const base = config.customDomain ? `https://${config.customDomain}` : config.siteUrl
-writeFileSync('public/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`)
+// Em demonstração (noindex) o rastreio continua liberado para o robô ler o meta noindex, mas sem sitemap.
+const sitemapLine = config.noindex ? '' : `\nSitemap: ${base}/sitemap.xml\n`
+writeFileSync('public/robots.txt', `User-agent: *\nAllow: /\n${sitemapLine}`)
 console.log('robots.txt gerado')

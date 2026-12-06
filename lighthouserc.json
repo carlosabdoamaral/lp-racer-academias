@@ -5,7 +5,11 @@
       "startServerReadyPattern": "Local",
       "url": ["http://localhost:4174/lp-racer-academias/"],
       "numberOfRuns": 1,
-      "settings": { "formFactor": "mobile", "chromeFlags": "--no-sandbox --headless=new" }
+      "settings": {
+        "formFactor": "mobile",
+        "chromeFlags": "--no-sandbox --headless=new",
+        "skipAudits": ["is-crawlable"]
+      }
     },
     "assert": {
       "assertions": {

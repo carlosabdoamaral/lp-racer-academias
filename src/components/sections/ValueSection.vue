@@ -1,12 +1,20 @@
 <template>
   <section id="proposta" class="section">
     <div class="container">
-      <h2>{{ site.proposta.titulo }}</h2>
-      <div class="grid">
-        <BaseCard v-for="item in site.proposta.itens" :key="item.titulo" :title="item.titulo">
-          <BaseIcon v-if="item.icone" :name="item.icone" />
+      <div class="section__head">
+        <p class="eyebrow">Por que treinar aqui</p>
+        <h2 class="display">{{ site.proposta.titulo }}</h2>
+      </div>
+      <div class="bento">
+        <article
+          v-for="(item, i) in site.proposta.itens"
+          :key="item.titulo"
+          :class="['bento__item', `bento__item--${i}`]"
+        >
+          <span class="bento__num" aria-hidden="true">{{ String(i + 1).padStart(2, '0') }}</span>
+          <h3>{{ item.titulo }}</h3>
           <p>{{ item.texto }}</p>
-        </BaseCard>
+        </article>
       </div>
     </div>
   </section>
@@ -15,9 +23,7 @@
 <script lang="ts">
 import { Component, Vue, toNative } from 'vue-facing-decorator'
 import { contentStore } from '../../stores/content.store'
-import BaseCard from '../ui/BaseCard.vue'
-import BaseIcon from '../ui/BaseIcon.vue'
-@Component({ components: { BaseCard, BaseIcon } })
+@Component
 class ValueSection extends Vue {
   get site() {
     return contentStore.site
