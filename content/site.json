@@ -1,0 +1,147 @@
+{
+  "$schema": "../schemas/site.schema.json",
+  "empresa": {
+    "nome": "Racer Academia",
+    "slogan": "Você de bem com a vida",
+    "descricao": "Academia na Trindade, em Florianópolis (SC), com musculação, treinamento funcional, hidroginástica e aulas coletivas. A unidade funciona dentro do Clube dos Oficiais (ABVO).",
+    "fundacao": 1986
+  },
+  "nicho": { "id": "academia_fitness", "subnicho": "academia de musculação, funcional e hidroginástica com aulas coletivas" },
+  "schemaType": "ExerciseGym",
+  "hero": {
+    "titulo": "Você de bem com a vida, treinando na Trindade",
+    "subtitulo": "Musculação, funcional, piscina e aulas coletivas em uma só academia, desde 1986. Chame no WhatsApp e conheça a Racer.",
+    "cta": "Fale no WhatsApp e conheça a academia",
+    "imagem": "",
+    "imagemAlt": ""
+  },
+  "proposta": {
+    "titulo": "Tudo para você treinar do seu jeito",
+    "itens": [
+      {
+        "titulo": "Estrutura completa",
+        "texto": "Musculação, cardio, treino funcional, personal trainer, vestiários com toalhas e secador de cabelo.",
+        "icone": "check"
+      },
+      {
+        "titulo": "Piscina e aulas coletivas",
+        "texto": "Hidroginástica na piscina da unidade e aulas como Boot Camp, Cross Training, Yôga, Bike e Dança.",
+        "icone": "clock"
+      },
+      {
+        "titulo": "Wellhub e TotalPass",
+        "texto": "Quem usa Wellhub (a partir do plano Silver) ou TotalPass (a partir do TP 2) pode treinar aqui.",
+        "icone": "tag"
+      },
+      {
+        "titulo": "No coração da Trindade",
+        "texto": "Dentro do Clube dos Oficiais (ABVO), na R. Lauro Linhares, com estacionamento e bicicletário.",
+        "icone": "pin"
+      }
+    ]
+  },
+  "servicos": [
+    {
+      "nome": "Musculação",
+      "descricao": "Área de musculação com pesos livres para treinar com liberdade.",
+      "preco": null
+    },
+    {
+      "nome": "Treinamento funcional",
+      "descricao": "Treino funcional e circuito funcional para movimentar o corpo todo.",
+      "preco": null
+    },
+    {
+      "nome": "Hidroginástica",
+      "descricao": "Aulas na piscina da unidade, uma opção de baixo impacto para as articulações.",
+      "preco": null
+    },
+    {
+      "nome": "Aulas coletivas",
+      "descricao": "Boot Camp, Cross Training, Yôga, Bike, Abdominal, Total Body, Mind Body e Dança.",
+      "preco": null
+    },
+    {
+      "nome": "Cardio e bike indoor",
+      "descricao": "Área de cardio, bike indoor e corrida na esteira.",
+      "preco": null
+    },
+    {
+      "nome": "Personal trainer",
+      "descricao": "Atendimento de personal trainer disponível na unidade.",
+      "preco": null
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre a Racer Academia",
+    "texto": "A Racer Academia está na Trindade, em Florianópolis, desde 1986. A unidade funciona dentro do Clube dos Oficiais (ABVO), na R. Lauro Linhares, e reúne musculação, treinamento funcional, hidroginástica e aulas coletivas. Nosso lema é simples: você de bem com a vida."
+  },
+  "diferenciais": [
+    { "texto": "Tradição na Trindade desde 1986" },
+    { "texto": "Piscina com aulas de hidroginástica" },
+    { "texto": "Vestiários masculino, feminino e infantil, com armários, chuveiros, toalhas e secador de cabelo" },
+    { "texto": "Estacionamento com vaga acessível, bicicletário e cafeteria" },
+    { "texto": "Banheiro e chuveiro acessíveis e espaço para cadeira de rodas" },
+    { "texto": "Ar-condicionado e Wi-Fi" },
+    { "texto": "Aceita Wellhub e TotalPass" }
+  ],
+  "depoimentos": [],
+  "faq": [
+    {
+      "pergunta": "Qual o horário de funcionamento da Racer Academia na Trindade?",
+      "resposta": "De segunda a sexta, das 6h30 às 22h, e aos sábados, das 8h30 às 13h30. Aos domingos a academia fica fechada."
+    },
+    {
+      "pergunta": "Onde fica a Racer Academia?",
+      "resposta": "Na R. Lauro Linhares, 1250, Trindade, Florianópolis (SC), CEP 88036-002, dentro do Clube dos Oficiais (ABVO)."
+    },
+    {
+      "pergunta": "A Racer aceita Wellhub e TotalPass?",
+      "resposta": "Sim. Aceitamos Wellhub a partir do plano Silver e TotalPass a partir do plano TP 2."
+    },
+    {
+      "pergunta": "A academia tem piscina e hidroginástica?",
+      "resposta": "Sim. A unidade tem piscina e oferece aulas de hidroginástica."
+    },
+    {
+      "pergunta": "Quais aulas coletivas a Racer oferece?",
+      "resposta": "Boot Camp, Cross Training, Yôga, Bike, Abdominal, Total Body, Mind Body e Dança. Para saber a grade e os horários, chame no WhatsApp."
+    },
+    {
+      "pergunta": "Tem estacionamento e vestiário?",
+      "resposta": "Sim. Há estacionamento (com vaga acessível), bicicletário e vestiários masculino, feminino e infantil, com armários, chuveiros, toalhas e secador de cabelo."
+    },
+    {
+      "pergunta": "A academia tem personal trainer?",
+      "resposta": "Sim, há atendimento de personal trainer disponível na unidade. Consulte condições pelo WhatsApp."
+    },
+    {
+      "pergunta": "Quanto custam os planos da Racer?",
+      "resposta": "Para saber valores e planos, consulte pelo WhatsApp. Nossa equipe responde e pode combinar a sua visita."
+    }
+  ],
+  "localizacao": {
+    "endereco": "R. Lauro Linhares, 1250 (dentro do Clube dos Oficiais, ABVO)",
+    "bairro": "Trindade",
+    "cidade": "Florianópolis",
+    "uf": "SC",
+    "cep": "88036-002",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=R.+Lauro+Linhares,+1250,+Trindade,+Florian%C3%B3polis,+SC,+88036-002"
+  },
+  "horarios": [
+    { "dias": "Segunda a sexta", "abre": "06:30", "fecha": "22:00" },
+    { "dias": "Sábado", "abre": "08:30", "fecha": "13:30" }
+  ],
+  "contato": {
+    "whatsapp": "5548988450699",
+    "mensagemWhatsapp": "Olá! Vim pelo site da Racer Academia e gostaria de informações sobre os planos e uma visita à unidade da Trindade.",
+    "telefone": "(48) 98845-0699",
+    "email": "",
+    "instagram": "https://www.instagram.com/raceracademia/"
+  },
+  "seo": {
+    "titulo": "Racer Academia Trindade | Academia em Florianópolis",
+    "descricao": "Academia na Trindade, em Florianópolis, desde 1986: musculação, funcional, hidroginástica e aulas coletivas. Aceita Wellhub e TotalPass.",
+    "imagemOg": ""
+  }
+}
