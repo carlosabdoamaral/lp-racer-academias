@@ -20,15 +20,6 @@ test('página inicial renderiza hero, CTA e seções', async ({ page }) => {
   await expect(page.locator('.preview-bar')).toHaveCount(config.noindex ? 1 : 0)
 })
 
-test('faixa animada pode ser pausada', async ({ page }) => {
-  await page.goto('./')
-  const toggle = page.getByRole('button', { name: 'Pausar animação' })
-  await toggle.click()
-  await expect(page.getByRole('button', { name: 'Retomar animação' })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  )
-})
 
 test('banner de cookies: recusar esconde e não carrega GA', async ({ page }) => {
   await page.goto('./')

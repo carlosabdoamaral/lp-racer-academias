@@ -47,13 +47,10 @@
       </dl>
     </div>
   </section>
-  <div :class="['marquee', { 'is-paused': paused }]">
+  <div class="marquee">
     <div class="marquee__track" aria-hidden="true">
       <span v-for="(m, i) in ticker" :key="i">{{ m }}<b>✦</b></span>
     </div>
-    <button type="button" class="marquee__toggle" :aria-pressed="paused" @click="paused = !paused">
-      {{ paused ? 'Retomar animação' : 'Pausar animação' }}
-    </button>
   </div>
 </template>
 
@@ -68,7 +65,6 @@ class HeroSection extends Vue {
     return contentStore.site
   }
   utms: string[] = []
-  paused = false
   get lines() {
     // Quebra após cada vírgula, mantendo a vírgula no texto.
     return this.site.hero.titulo.split(/(?<=,)\s*/)

@@ -59,7 +59,6 @@ a {
 .plan--hot :focus-visible,
 .section--light :focus-visible,
 .unit :focus-visible,
-.marquee :focus-visible,
 .preview-bar :focus-visible {
   outline-color: var(--claro-texto);
 }
@@ -383,25 +382,8 @@ img {
   font-weight: 400;
   font-size: 0.7em;
 }
-.marquee:hover .marquee__track,
-.marquee.is-paused .marquee__track {
+.marquee:hover .marquee__track {
   animation-play-state: paused;
-}
-.marquee__toggle {
-  position: absolute;
-  right: clamp(1.25rem, 4vw, 4rem);
-  top: 50%;
-  transform: translateY(-50%) rotate(1.2deg);
-  min-height: 44px;
-  padding: 0 1rem;
-  border: 2px solid var(--claro-texto);
-  border-radius: var(--raio-pill);
-  background: var(--claro-texto);
-  color: var(--cor-texto);
-  font: 700 0.875rem/1 var(--fonte-corpo);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  cursor: pointer;
 }
 
 /* ---------- Seções ---------- */
@@ -1304,12 +1286,6 @@ html.has-cookie .wa-float {
   .faq__plus::before,
   .faq__plus::after {
     background: CanvasText;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .marquee__toggle {
-    display: none; /* a faixa já fica parada */
   }
 }
 
