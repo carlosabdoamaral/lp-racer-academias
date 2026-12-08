@@ -1318,3 +1318,20 @@ html.has-cookie .wa-float {
   outline-offset: 2px;
   box-shadow: 0 0 0 7px #fff;
 }
+
+/* Modalidades em telas estreitas: número menor, sem seta, nome cabe sem quebrar a palavra. */
+@media (max-width: 479px) {
+  .mod {
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 0 var(--espaco-sm);
+  }
+  .mod__num {
+    padding-left: 0;
+  }
+  .mod__name {
+    font-size: clamp(1.35rem, 7.2vw, 2rem);
+  }
+  .mod__arrow {
+    display: none;
+  }
+}
