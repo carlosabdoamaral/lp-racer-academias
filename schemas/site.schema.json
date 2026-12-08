@@ -40,6 +40,10 @@
         },
         "fundacao": {
           "type": ["integer", "null"]
+        },
+        "logo": {
+          "type": "string",
+          "pattern": "^img/.+\\.(svg|png|webp)$"
         }
       }
     },

@@ -1336,3 +1336,21 @@ html.has-cookie .wa-float {
     display: none;
   }
 }
+
+/* Logo oficial (barra preta com RACER) no cabeçalho */
+.brand__logo {
+  display: block;
+  height: 30px;
+  width: auto;
+}
+@media (max-width: 479px) {
+  .brand__logo {
+    height: 22px;
+  }
+}
+/* Em telas muito estreitas o WhatsApp do topo some: o botão flutuante cobre o contato. */
+@media (max-width: 419px) {
+  .topbar__wa {
+    display: none;
+  }
+}

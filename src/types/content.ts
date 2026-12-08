@@ -57,7 +57,13 @@ export interface Textos {
 export interface SiteContent {
   textos: Textos
   unidades?: Unidade[]
-  empresa: { nome: string; slogan: string; descricao: string; fundacao?: number | null }
+  empresa: {
+    nome: string
+    slogan: string
+    descricao: string
+    fundacao?: number | null
+    logo?: string
+  }
   nicho: { id: string; subnicho?: string }
   schemaType: string
   hero: { titulo: string; subtitulo: string; cta: string; imagem?: string; imagemAlt?: string }

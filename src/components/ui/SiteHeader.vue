@@ -2,8 +2,18 @@
   <header class="topbar">
     <div class="container topbar__inner">
       <RouterLink to="/" class="brand">
-        <span class="brand__mark" aria-hidden="true">{{ initial }}</span>
-        <span class="brand__name">{{ site.empresa.nome }}</span>
+        <img
+          v-if="logo"
+          class="brand__logo"
+          :src="logo"
+          :alt="site.empresa.nome"
+          width="1615"
+          height="196"
+        />
+        <template v-else>
+          <span class="brand__mark" aria-hidden="true">{{ initial }}</span>
+          <span class="brand__name">{{ site.empresa.nome }}</span>
+        </template>
       </RouterLink>
       <nav class="topnav" aria-label="Principal">
         <RouterLink :to="{ path: '/', hash: '#servicos' }">Modalidades</RouterLink>
@@ -13,7 +23,7 @@
       </nav>
       <a
         v-if="link"
-        class="btn btn--primary btn--sm"
+        class="btn btn--primary btn--sm topbar__wa"
         :href="link"
         target="_blank"
         rel="noopener noreferrer"
@@ -35,6 +45,10 @@ class SiteHeader extends Vue {
   utms: string[] = []
   get site() {
     return contentStore.site
+  }
+  get logo() {
+    const l = this.site.empresa.logo
+    return l ? import.meta.env.BASE_URL + l : ''
   }
   get initial() {
     return this.site.empresa.nome.charAt(0)

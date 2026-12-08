@@ -26,6 +26,7 @@ export function buildJsonLd(s: SiteContent) {
     },
     openingHours: s.horarios.map((h) => `${h.dias} ${h.abre}-${h.fecha}`),
   }
+  if (s.empresa.logo) business.logo = canonicalUrl('/') + s.empresa.logo
   if (s.contato.telefone) business.telephone = s.contato.telefone
   if (s.contato.email) business.email = s.contato.email
   if (s.contato.instagram) business.sameAs = [s.contato.instagram]

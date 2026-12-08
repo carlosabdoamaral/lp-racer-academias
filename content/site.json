@@ -4,7 +4,8 @@
     "nome": "Racer Academia",
     "slogan": "Você de bem com a vida",
     "descricao": "Rede de academias em Florianópolis e São José (SC), desde 1984, com unidades na Trindade, no Rio Tavares e em Campinas. Musculação, treinamento funcional, natação, hidroginástica, aulas coletivas e artes marciais.",
-    "fundacao": 1984
+    "fundacao": 1984,
+    "logo": "img/logo-racer.svg"
   },
   "nicho": {
     "id": "academia_fitness",
