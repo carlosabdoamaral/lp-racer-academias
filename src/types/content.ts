@@ -45,7 +45,17 @@ export interface Unidade {
   planos: Plano[]
 }
 
+export interface Textos {
+  previa: string
+  unidadesTitulo: string
+  servicosLead: string
+  planosNota: string
+  planoSelo: string
+  mensagemPlano: string
+}
+
 export interface SiteContent {
+  textos: Textos
   unidades?: Unidade[]
   empresa: { nome: string; slogan: string; descricao: string; fundacao?: number | null }
   nicho: { id: string; subnicho?: string }

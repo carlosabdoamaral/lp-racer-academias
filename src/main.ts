@@ -12,5 +12,6 @@ const routes: RouteRecordRaw[] = [
 export const createApp = ViteSSG(App, {
   routes,
   base: import.meta.env.BASE_URL,
-  scrollBehavior: (to) => (to.hash ? { el: to.hash } : { top: 0 }),
+  // top = altura do cabeçalho fixo (--header-h), para o título não ficar escondido.
+  scrollBehavior: (to) => (to.hash ? { el: to.hash, top: 68 } : { top: 0 }),
 })

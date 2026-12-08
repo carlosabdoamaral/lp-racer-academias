@@ -6,7 +6,7 @@
           <p class="eyebrow">Modalidades</p>
           <h2 class="display">Escolha<br />seu treino</h2>
         </div>
-        <p class="section__lead">{{ site.servicos.length }} formas de treinar no mesmo lugar.</p>
+        <p class="section__lead">{{ site.textos.servicosLead }}</p>
       </div>
       <ol class="mods">
         <li v-for="(s, i) in site.servicos" :key="s.nome" class="mod">

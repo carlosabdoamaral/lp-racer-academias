@@ -3,7 +3,7 @@
     <div class="container">
       <div class="section__head">
         <p class="eyebrow">Unidades</p>
-        <h2 class="display">Uma Racer<br />perto de você</h2>
+        <h2 class="display">{{ title }}</h2>
       </div>
       <div class="units">
         <article v-for="(u, i) in units" :key="u.nome" class="unit">
@@ -27,7 +27,7 @@
               class="btn btn--dark btn--sm"
               :href="wa(u.whatsapp)"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
               @click="onWa(u.nome)"
               >WhatsApp <span class="btn__arrow" aria-hidden="true">→</span></a
             >
@@ -36,7 +36,7 @@
               class="btn btn--outline-dark btn--sm"
               :href="u.mapsUrl"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
               @click="onMaps(u.nome)"
               >Como chegar</a
             >
@@ -56,6 +56,9 @@ import type { Unidade } from '../../types/content'
 @Component
 class LocationSection extends Vue {
   utms: string[] = []
+  get title() {
+    return contentStore.site.textos.unidadesTitulo
+  }
   get units(): Unidade[] {
     const s = contentStore.site
     if (s.unidades?.length) return s.unidades

@@ -5,8 +5,8 @@
       class="hero__bg"
       :src="asset(site.hero.imagem)"
       :alt="site.hero.imagemAlt"
-      width="1672"
-      height="941"
+      width="1280"
+      height="720"
       fetchpriority="high"
     />
     <span class="hero__ghost" aria-hidden="true">{{ ghost }}</span>
@@ -47,10 +47,13 @@
       </dl>
     </div>
   </section>
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track">
+  <div :class="['marquee', { 'is-paused': paused }]">
+    <div class="marquee__track" aria-hidden="true">
       <span v-for="(m, i) in ticker" :key="i">{{ m }}<b>✦</b></span>
     </div>
+    <button type="button" class="marquee__toggle" :aria-pressed="paused" @click="paused = !paused">
+      {{ paused ? 'Retomar animação' : 'Pausar animação' }}
+    </button>
   </div>
 </template>
 
@@ -65,6 +68,7 @@ class HeroSection extends Vue {
     return contentStore.site
   }
   utms: string[] = []
+  paused = false
   get lines() {
     // Quebra após cada vírgula, mantendo a vírgula no texto.
     return this.site.hero.titulo.split(/(?<=,)\s*/)
@@ -104,7 +108,8 @@ class HeroSection extends Vue {
   }
   onCta() {
     track('click_cta_principal', { origem: 'hero' })
-    track('click_whatsapp', { origem: 'hero' })
+    // Com planos, o CTA rola até #planos: o clique no WhatsApp é contado lá.
+    if (this.ctaHref !== '#planos') track('click_whatsapp', { origem: 'hero' })
   }
 }
 export default toNative(HeroSection)

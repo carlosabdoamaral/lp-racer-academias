@@ -1,5 +1,5 @@
 // Gera dist/sitemap.xml após o build estático.
-import { writeFileSync } from 'node:fs'
+import { rmSync, writeFileSync } from 'node:fs'
 import config from '../site.config.ts'
 
 const routes = ['/', '/privacidade']
@@ -8,6 +8,13 @@ const base = config.customDomain ? `https://${config.customDomain}` : config.sit
 const urls = routes
   .map((r) => `  <url><loc>${base}${r === '/' ? '/' : r}</loc><lastmod>${today}</lastmod></url>`)
   .join('\n')
+
+// Em demonstração (noindex) não há sitemap.
+if (config.noindex) {
+  rmSync('dist/sitemap.xml', { force: true })
+  console.log('sitemap.xml omitido (demonstração)')
+  process.exit(0)
+}
 
 writeFileSync(
   'dist/sitemap.xml',

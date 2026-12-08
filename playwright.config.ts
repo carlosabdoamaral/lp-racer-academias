@@ -1,7 +1,8 @@
 import { defineConfig, devices } from '@playwright/test'
 import config from './site.config.ts'
 
-const port = 4173
+// Porta própria por projeto: outra pré-visualização em 4173 seria reaproveitada e os testes rodariam no site errado.
+const port = Number(process.env.E2E_PORT ?? 4181)
 export default defineConfig({
   testDir: 'tests/e2e',
   use: { baseURL: `http://localhost:${port}${config.basePath}` },

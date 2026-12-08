@@ -1,5 +1,5 @@
 <template>
-  <div v-if="visible" class="cookie" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
+  <div v-if="visible" ref="box" class="cookie" role="region" aria-label="Aviso de cookies">
     <p>
       Usamos cookies de análise somente com a sua permissão.
       <RouterLink to="/privacidade">Política de privacidade</RouterLink>
@@ -22,14 +22,37 @@ class CookieBanner extends Vue {
   get visible() {
     return this.mountedOnClient && !consentStore.state.decided
   }
+  observer: ResizeObserver | null = null
   mounted() {
     this.mountedOnClient = true
+    this.$nextTick(() => this.reserve())
+  }
+  beforeUnmount() {
+    this.release()
+  }
+  /** Reserva a altura do aviso no fim da página para ele não cobrir o foco nem o botão flutuante. */
+  reserve() {
+    const box = this.$refs.box as HTMLElement | undefined
+    if (!box || typeof ResizeObserver === 'undefined') return
+    const root = document.documentElement
+    root.classList.add('has-cookie')
+    this.observer = new ResizeObserver(() =>
+      root.style.setProperty('--cookie-h', `${box.offsetHeight}px`),
+    )
+    this.observer.observe(box)
+  }
+  release() {
+    this.observer?.disconnect()
+    this.observer = null
+    document.documentElement.classList.remove('has-cookie')
   }
   accept() {
     consentStore.accept()
+    this.release()
   }
   reject() {
     consentStore.reject()
+    this.release()
   }
 }
 export default toNative(CookieBanner)

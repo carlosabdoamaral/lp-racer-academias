@@ -1,22 +1,22 @@
 <template>
   <header class="topbar">
     <div class="container topbar__inner">
-      <RouterLink to="/" class="brand" :aria-label="`${site.empresa.nome}, início`">
+      <RouterLink to="/" class="brand">
         <span class="brand__mark" aria-hidden="true">{{ initial }}</span>
         <span class="brand__name">{{ site.empresa.nome }}</span>
       </RouterLink>
       <nav class="topnav" aria-label="Principal">
-        <a href="#servicos">Modalidades</a>
-        <a href="#planos">Planos</a>
-        <a href="#localizacao">Unidades</a>
-        <a href="#faq">Dúvidas</a>
+        <RouterLink :to="{ path: '/', hash: '#servicos' }">Modalidades</RouterLink>
+        <RouterLink :to="{ path: '/', hash: '#planos' }">Planos</RouterLink>
+        <RouterLink :to="{ path: '/', hash: '#localizacao' }">Unidades</RouterLink>
+        <RouterLink :to="{ path: '/', hash: '#faq' }">Dúvidas</RouterLink>
       </nav>
       <a
         v-if="link"
         class="btn btn--primary btn--sm"
         :href="link"
         target="_blank"
-        rel="noopener"
+        rel="noopener noreferrer"
         @click="onClick"
         >WhatsApp <span class="btn__arrow" aria-hidden="true">→</span></a
       >

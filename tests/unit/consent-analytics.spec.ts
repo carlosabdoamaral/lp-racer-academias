@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { consentStore } from '../../src/stores/consent.store'
+import config from '../../site.config.ts'
 import { loadAnalytics } from '../../src/services/analytics'
 
 describe('consentimento e analytics', () => {
@@ -16,7 +17,7 @@ describe('consentimento e analytics', () => {
   it('aceitar persiste a decisão', () => {
     consentStore.accept()
     expect(consentStore.state.granted).toBe(true)
-    expect(JSON.parse(localStorage.getItem('consent.v1')!).granted).toBe(true)
+    expect(JSON.parse(localStorage.getItem(`consent.v1:${config.basePath}`)!).granted).toBe(true)
   })
   it('não carrega GA sem ga4Id mesmo com consentimento', () => {
     consentStore.accept()

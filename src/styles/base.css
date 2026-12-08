@@ -21,6 +21,10 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: var(--header-h);
 }
+html,
+body {
+  overflow-x: clip; /* a faixa inclinada passa da borda; clip não quebra o cabeçalho sticky */
+}
 body {
   margin: 0;
   font-family: var(--fonte-corpo);
@@ -47,8 +51,17 @@ a {
   color: inherit;
 }
 :focus-visible {
-  outline: 3px solid var(--cor-primaria);
+  outline: 3px solid var(--cor-secundaria);
   outline-offset: 3px;
+}
+/* Anel escuro onde o fundo é laranja ou claro (o amarelo não teria contraste ali). */
+.cta-final :focus-visible,
+.plan--hot :focus-visible,
+.section--light :focus-visible,
+.unit :focus-visible,
+.marquee :focus-visible,
+.preview-bar :focus-visible {
+  outline-color: var(--claro-texto);
 }
 img {
   max-width: 100%;
@@ -187,7 +200,7 @@ img {
   top: 0;
   z-index: 40;
   height: var(--header-h);
-  background: rgba(10, 10, 10, 0.78);
+  background: rgba(10, 10, 10, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--linha);
@@ -370,8 +383,25 @@ img {
   font-weight: 400;
   font-size: 0.7em;
 }
-.marquee:hover .marquee__track {
+.marquee:hover .marquee__track,
+.marquee.is-paused .marquee__track {
   animation-play-state: paused;
+}
+.marquee__toggle {
+  position: absolute;
+  right: clamp(1.25rem, 4vw, 4rem);
+  top: 50%;
+  transform: translateY(-50%) rotate(1.2deg);
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 2px solid var(--claro-texto);
+  border-radius: var(--raio-pill);
+  background: var(--claro-texto);
+  color: var(--cor-texto);
+  font: 700 0.875rem/1 var(--fonte-corpo);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
 }
 
 /* ---------- Seções ---------- */
@@ -491,7 +521,7 @@ img {
 .mod {
   position: relative;
   display: grid;
-  grid-template-columns: 3.5rem 1fr auto;
+  grid-template-columns: 3.5rem minmax(0, 1fr) auto;
   align-items: center;
   gap: 0 var(--espaco-lg);
   padding: clamp(1.25rem, 2.5vw, 2rem) 0;
@@ -518,7 +548,8 @@ img {
 }
 .mod__name {
   margin: 0;
-  font-size: clamp(2rem, 5.5vw, 4.25rem);
+  font-size: clamp(1.6rem, 5.5vw, 4.25rem);
+  overflow-wrap: anywhere;
   transition: transform 0.35s var(--ease);
 }
 .mod__desc {
@@ -526,6 +557,7 @@ img {
   margin: 0.4rem 0 0;
   color: var(--claro-suave);
   max-width: 60ch;
+  overflow-wrap: anywhere;
 }
 .mod__arrow {
   grid-row: 1 / span 2;
@@ -1237,4 +1269,52 @@ address {
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* ---------- Faixa de demonstração ---------- */
+.preview-bar {
+  margin: 0;
+  padding: 0.6rem clamp(1.25rem, 4vw, 4rem);
+  background: var(--cor-secundaria);
+  color: var(--claro-texto);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* ---------- Aviso de cookies aberto: reserva espaço no fim da página ---------- */
+html.has-cookie {
+  scroll-padding-bottom: calc(var(--cookie-h, 0px) + 2rem);
+}
+html.has-cookie body {
+  padding-bottom: calc(var(--cookie-h, 0px) + 2rem);
+}
+html.has-cookie .wa-float {
+  bottom: calc(var(--cookie-h, 0px) + 2 * var(--espaco-md));
+}
+
+/* ---------- Modo de alto contraste (forced-colors) ---------- */
+@media (forced-colors: active) {
+  .tab.is-active {
+    background: Highlight;
+    color: HighlightText;
+  }
+  .faq__plus::before,
+  .faq__plus::after {
+    background: CanvasText;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee__toggle {
+    display: none; /* a faixa já fica parada */
+  }
+}
+
+/* Botão flutuante passa sobre fundos claros e escuros: anel de dois tons. */
+.wa-float:focus-visible {
+  outline: 3px solid var(--claro-texto);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 7px #fff;
 }

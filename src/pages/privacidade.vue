@@ -13,8 +13,8 @@
         anonimizado.
       </p>
       <p>
-        Ao entrar em contato pelo WhatsApp, telefone, e-mail ou formulário, os dados que você enviar
-        são usados apenas para responder ao seu pedido.
+        Ao entrar em contato pelo WhatsApp ou telefone, os dados que você enviar são usados apenas
+        para responder ao seu pedido.
       </p>
       <h2>Cookies</h2>
       <p>
@@ -24,9 +24,15 @@
       <h2>Seus direitos</h2>
       <p>
         Você pode pedir acesso, correção ou exclusão dos seus dados a qualquer momento
-        <span v-if="site.contato.email">
-          pelo e-mail <a :href="`mailto:${site.contato.email}`">{{ site.contato.email }}</a></span
-        >.
+        <template v-if="site.contato.email">
+          pelo e-mail <a :href="`mailto:${site.contato.email}`">{{ site.contato.email }}</a>.
+        </template>
+        <template v-else>
+          pelo WhatsApp
+          <a :href="waLink" target="_blank" rel="noopener noreferrer">{{
+            site.contato.telefone
+          }}</a>.
+        </template>
       </p>
       <h2>Controlador</h2>
       <p>
@@ -42,6 +48,7 @@ import { Component, Setup, Vue, toNative } from 'vue-facing-decorator'
 import { useHead } from '@unhead/vue'
 import { contentStore } from '../stores/content.store'
 import { buildHead } from '../services/seo'
+import { whatsappLink } from '../services/contact'
 
 @Component
 class PrivacidadePage extends Vue {
@@ -58,6 +65,9 @@ class PrivacidadePage extends Vue {
 
   get site() {
     return contentStore.site
+  }
+  get waLink() {
+    return whatsappLink(this.site.contato.whatsapp)
   }
 }
 export default toNative(PrivacidadePage)

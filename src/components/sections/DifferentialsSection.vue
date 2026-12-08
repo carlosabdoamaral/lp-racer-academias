@@ -5,7 +5,13 @@
         <p class="eyebrow">Estrutura</p>
         <h2 class="display">O que você encontra</h2>
       </div>
-      <div v-if="site.galeria && site.galeria.length" class="gallery">
+      <div
+        v-if="site.galeria && site.galeria.length"
+        class="gallery"
+        tabindex="0"
+        role="region"
+        aria-label="Fotos da estrutura"
+      >
         <img
           v-for="g in site.galeria"
           :key="g.src"

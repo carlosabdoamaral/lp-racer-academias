@@ -1,5 +1,5 @@
 // Gera public/llms.txt e public/robots.txt a partir de content/site.json e site.config.ts.
-import { readFileSync, writeFileSync } from 'node:fs'
+import { readFileSync, rmSync, writeFileSync } from 'node:fs'
 import config from '../site.config.ts'
 
 const s = JSON.parse(readFileSync('content/site.json', 'utf8'))
@@ -28,8 +28,14 @@ out.push(
   '',
 )
 
-writeFileSync('public/llms.txt', out.join('\n'))
-console.log('llms.txt gerado')
+// Em demonstração (noindex) o llms.txt não é publicado: o meta noindex não vale para robôs de IA.
+if (config.noindex) {
+  rmSync('public/llms.txt', { force: true })
+  console.log('llms.txt omitido (demonstração)')
+} else {
+  writeFileSync('public/llms.txt', out.join('\n'))
+  console.log('llms.txt gerado')
+}
 
 // robots.txt com o sitemap da URL pública.
 const base = config.customDomain ? `https://${config.customDomain}` : config.siteUrl

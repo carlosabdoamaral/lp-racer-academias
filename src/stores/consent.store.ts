@@ -1,6 +1,8 @@
 import { reactive, readonly } from 'vue'
+import config from '../../site.config.ts'
 
-const KEY = 'consent.v1'
+// Chave por site: vários projetos dividem a origem carlosabdoamaral.github.io.
+const KEY = `consent.v1:${config.basePath}`
 const state = reactive({ granted: false, decided: false })
 const listeners: Array<(granted: boolean) => void> = []
 

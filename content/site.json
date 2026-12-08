@@ -33,7 +33,7 @@
       },
       {
         "titulo": "Wellhub e TotalPass",
-        "texto": "Quem usa Wellhub (a partir do plano Silver) ou TotalPass (a partir do TP 2) pode treinar aqui.",
+        "texto": "Na Trindade, quem usa Wellhub (a partir do plano Silver) ou TotalPass (a partir do TP 2) pode treinar. No Rio Tavares, TotalPass.",
         "icone": "tag"
       },
       {
@@ -111,7 +111,7 @@
       "texto": "Ar-condicionado e Wi-Fi"
     },
     {
-      "texto": "Aceita Wellhub e TotalPass"
+      "texto": "Wellhub e TotalPass na Trindade, TotalPass no Rio Tavares"
     }
   ],
   "depoimentos": [],
@@ -126,7 +126,7 @@
     },
     {
       "pergunta": "A Racer aceita Wellhub e TotalPass?",
-      "resposta": "Sim. Aceitamos Wellhub a partir do plano Silver e TotalPass a partir do plano TP 2."
+      "resposta": "Na Trindade, sim: Wellhub a partir do plano Silver e TotalPass a partir do plano TP 2. No Rio Tavares, TotalPass. Para Campinas, confirme pelo WhatsApp da unidade."
     },
     {
       "pergunta": "A academia tem piscina e hidroginástica?",
@@ -134,11 +134,11 @@
     },
     {
       "pergunta": "Quais aulas coletivas a Racer oferece?",
-      "resposta": "Boot Camp, Cross Training, Yôga, Bike, Abdominal, Total Body, Mind Body e Dança. Para saber a grade e os horários, chame no WhatsApp."
+      "resposta": "Na Trindade: Boot Camp, Cross Training, Yôga, Bike, Abdominal, Total Body, Mind Body e Dança. No Rio Tavares: yoga, funcional, bike, dança, abdominal e glúteos, alongamento. Para a grade e os horários, chame no WhatsApp da unidade."
     },
     {
       "pergunta": "Tem estacionamento e vestiário?",
-      "resposta": "Sim. Há estacionamento (com vaga acessível), bicicletário e vestiários masculino, feminino e infantil, com armários, chuveiros, toalhas e secador de cabelo."
+      "resposta": "Na Trindade, sim: estacionamento (com vaga acessível), bicicletário e vestiários masculino, feminino e infantil, com armários, chuveiros, toalhas e secador de cabelo."
     },
     {
       "pergunta": "A academia tem personal trainer?",
@@ -303,5 +303,13 @@
       "src": "img/estrutura-3-600.webp",
       "alt": "Área de aparelhos com bancos ajustáveis e janelas amplas ao pôr do sol"
     }
-  ]
+  ],
+  "textos": {
+    "previa": "Prévia não oficial, feita para apresentação à Racer Academia. Imagens ilustrativas; preços e dados conforme o site oficial em dezembro de 2026.",
+    "unidadesTitulo": "Uma Racer perto de você",
+    "servicosLead": "Musculação nas três unidades, piscina na Trindade e lutas no Rio Tavares e em Campinas.",
+    "planosNota": "Valores do site oficial de cada unidade, consultados em dezembro de 2026. Condições e detalhes são confirmados pela equipe no WhatsApp.",
+    "planoSelo": "Mais vantajoso",
+    "mensagemPlano": "Olá! Vim pelo site e tenho interesse em \"{plano}\" ({preco}) na unidade {unidade}. Como faço para contratar?"
+  }
 }
