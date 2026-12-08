@@ -1290,8 +1290,9 @@ html.has-cookie {
 html.has-cookie body {
   padding-bottom: calc(var(--cookie-h, 0px) + 2rem);
 }
+/* translate (e não bottom) para subir o botão: não conta como deslocamento de layout (CLS). */
 html.has-cookie .wa-float {
-  bottom: calc(var(--cookie-h, 0px) + 2 * var(--espaco-md));
+  translate: 0 calc(-1 * (var(--cookie-h, 0px) + var(--espaco-md)));
 }
 
 /* ---------- Modo de alto contraste (forced-colors) ---------- */

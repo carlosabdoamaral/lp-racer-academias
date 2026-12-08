@@ -4,7 +4,7 @@
       "startServerCommand": "npx vite preview --port 4174 --strictPort",
       "startServerReadyPattern": "Local",
       "url": ["http://localhost:4174/lp-racer-academias/"],
-      "numberOfRuns": 1,
+      "numberOfRuns": 3,
       "settings": {
         "formFactor": "mobile",
         "chromeFlags": "--no-sandbox --headless=new",
